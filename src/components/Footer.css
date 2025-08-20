@@ -1,0 +1,21 @@
+.footer-icon {
+  color: #333;               /* default color */
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-icon:hover {
+  color: #0a66c2;            /* LinkedIn blue on hover */
+  transform: scale(1.2);     /* pop effect */
+}
+
+.footer-icon:nth-child(1):hover {
+  color: #d93025;            /* Gmail red */
+}
+
+.footer-icon:nth-child(2):hover {
+  color: #0a66c2;            /* LinkedIn blue */
+}
+
+.footer-icon:nth-child(3):hover {
+  color: #000;               /* GitHub black */
+}
